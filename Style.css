@@ -1,0 +1,59 @@
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#667eea,#764ba2);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container{
+background:white;
+padding:40px;
+border-radius:10px;
+width:350px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.password-box{
+display:flex;
+margin-top:20px;
+}
+
+.password-box input{
+flex:1;
+padding:10px;
+font-size:16px;
+border:1px solid #ccc;
+border-radius:5px 0 0 5px;
+}
+
+.password-box button{
+padding:10px;
+border:none;
+background:#764ba2;
+color:white;
+cursor:pointer;
+border-radius:0 5px 5px 0;
+}
+
+.strength-meter{
+height:10px;
+background:#eee;
+margin-top:20px;
+border-radius:5px;
+overflow:hidden;
+}
+
+#strength-bar{
+height:100%;
+width:0%;
+transition:0.3s;
+}
+
+#suggestions{
+text-align:left;
+font-size:14px;
+color:#555;
+}
